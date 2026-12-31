@@ -350,6 +350,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 
 ### 效率工具
 
+- [skill-audit](https://github.com/Kaw4d/skill-audit) - 本地静态审计 Agent 技能，不执行被审计代码，中英双语规则，盲测结果如实公开。
 - [github1s](https://github.com/conwnet/github1s) - 直接用 VS Code 方式打开 GitHub 代码的工具。[<img src="https://tva1.sinaimg.cn/large/008i3skNly1gxlhtmg11mj305k05k746.jpg" alt="微信"  width="18px" height="18px" />](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA%3D%3D&chksm=f9a22041ced5a957749df576c4235cd0fef8af1edd46bb972e5c268b0e836bc5a04518d4f564&idx=1&mid=2247496584&scene=21&sn=ebf005a20ba375a4903aa3218648ea63#wechat_redirect)
 - [wox](https://github.com/Wox-launcher/Wox) - 一款国产开源免费的软件快捷启动工具。[<img src="https://tva1.sinaimg.cn/large/008i3skNly1gxlhtmg11mj305k05k746.jpg" alt="微信"  width="18px" height="18px" />](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA%3D%3D&chksm=f9a1c286ced64b9098c34a21dcaac3eef9d22f765dc1ef04fe891803f16eaa7c8c3c91d592f3&idx=1&mid=2247487823&scene=21&sn=9089d9cc38cda536fe2caea8bd6dbd65#wechat_redirect)
 - [winget-cli](https://github.com/microsoft/winget-cli) - 微软官方也为 Windows 系统发布了一款名为 Winget 的软件包管理工具。[<img src="https://tva1.sinaimg.cn/large/008i3skNly1gxlhtmg11mj305k05k746.jpg" alt="微信"  width="18px" height="18px" />](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA%3D%3D&chksm=f9a22048ced5a95e05b7edd590a500f38bf75ec42024d84c3a2be27e1f06c03369308610a93a&idx=1&mid=2247496577&scene=21&sn=0e51c7bb103edc9a9a1dda7a9012aee0#wechat_redirect)
